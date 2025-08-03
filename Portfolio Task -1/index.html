@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>My Portfolio</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <!-- Navbar -->
+  <header>
+    <nav class="navbar">
+      <h1 class="logo">Dheeraj Khandelwal</h1>
+      <ul>
+        <li><a href="#home">Home</a></li>
+        <li><a href="#about">About</a></li>
+        <li><a href="#projects">Projects</a></li>
+        <li><a href="#skills">Skills</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <!-- Hero Section -->
+  <section id="home" class="hero">
+  <div class="hero-overlay">
+    <div class="hero-text">
+      <h2>Hi, I'm <span>Dheeraj Khandelwal</span></h2>
+      <p>A Web Developer & Designer</p>
+      <a href="https://foodieeexpress.netlify.app/" class="btn _blank">View My Work</a>
+    </div>
+  </div>
+</section>
+
+  <!-- About Section -->
+  <section id="about" class="about">
+    <div class="about-img">
+      <img src="https://t4.ftcdn.net/jpg/03/26/98/51/360_F_326985142_1aaKcEjMQW6ULp6oI9MYuv8lN9f8sFmj.jpg" alt="My Photo">
+    </div>
+    <div class="about-text">
+      <h2>About Me</h2>
+      <p>I am a passionate web developer skilled in HTML, CSS, JavaScript, and React. I love creating modern, responsive, and user-friendly websites.</p>
+      <a href="#" class="btn">Download CV</a>
+    </div>
+  </section>
+
+  <!-- Projects Section -->
+  <section id="projects" class="projects">
+    <h2>My Projects</h2>
+    <div class="project-grid">
+      <div class="project-card">
+        <img src="images/project1.jpg" alt="Project 1">
+        <h3>Project One</h3>
+        <p>Responsive website built with HTML, CSS, and JS.</p>
+      </div>
+      <div class="project-card">
+        <img src="images/project2.jpg" alt="Project 2">
+        <h3>Project Two</h3>
+        <p>React-based application with dynamic features.</p>
+      </div>
+      <div class="project-card">
+        <img src="images/project3.jpg" alt="Project 3">
+        <h3>Project Three</h3>
+        <p>Portfolio design with animations and effects.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Skills Section -->
+  <section id="skills" class="skills">
+    <h2>My Skills</h2>
+    <div class="skill-bar">
+      <p>HTML</p>
+      <div class="bar"><span style="width: 90%"></span></div>
+    </div>
+    <div class="skill-bar">
+      <p>CSS</p>
+      <div class="bar"><span style="width: 85%"></span></div>
+    </div>
+    <div class="skill-bar">
+      <p>JavaScript</p>
+      <div class="bar"><span style="width: 75%"></span></div>
+    </div>
+    <div class="skill-bar">
+      <p>React</p>
+      <div class="bar"><span style="width: 70%"></span></div>
+    </div>
+  </section>
+
+  <!-- Contact Section -->
+  <section id="contact" class="contact">
+    <h2>Contact Me</h2>
+    <form id="contactForm">
+      <input type="text" id="name" placeholder="Your Name" required>
+      <input type="email" id="email" placeholder="Your Email" required>
+      <textarea id="message" placeholder="Your Message" required></textarea>
+      <button type="submit" class="btn">Send</button>
+    </form>
+    <p id="formMessage"></p>
+  </section>
+
+  <!-- Footer -->
+  <footer>
+    <p>© 2025 MyPortfolio | Designed by Dheeraj</p>
+    <div class="socials">
+      <a href="#">LinkedIn</a> | <a href="#">GitHub</a> | <a href="#">Instagram</a>
+    </div>
+  </footer>
+</body>
+</html>
